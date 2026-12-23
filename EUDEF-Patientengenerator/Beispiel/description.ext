@@ -1,0 +1,3 @@
+class CfgFunctions {
+    #include "medic-script\CfgFunctions.hpp"
+};

@@ -1,0 +1,14 @@
+// Nur für die mitgelieferte VR-Mission. Eigene Missionseinstellungen beibehalten.
+class Header {
+    gameType = "Coop";
+    minPlayers = 1;
+    maxPlayers = 2;
+};
+disabledAI = 1;
+
+class CfgFunctions {
+    #include "exercise-script\CfgFunctions.hpp"
+};
+class RscTitles {
+    #include "exercise-script\ui\notifications.hpp"
+};

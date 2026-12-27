@@ -1,0 +1,140 @@
+version=54;
+binarizationWanted=0;
+sourceName="EUDEF_Uebung";
+addons[]={"A3_Characters_F","A3_Characters_F_Civil","A3_Structures_F_Items_Electronics","A3_Structures_F_Mil_Helipads"};
+randomSeed=279052;
+class ScenarioData {
+    author="EUDEF";
+};
+class Mission {
+    class Intel {
+        year=2035;
+        month=6;
+        day=6;
+        hour=12;
+        minute=0;
+    };
+    class Entities {
+        items=8;
+        class Item0 {
+            dataType="Group";
+            side="West";
+            id=0;
+            class Entities {
+                items=2;
+                class Item0 {
+                    dataType="Object";
+                    class PositionInfo {position[]={3072,5,8000};};
+                    side="West";
+                    flags=7;
+                    class Attributes {isPlayer=1;description="Ausbilder 1";};
+                    id=1;
+                    type="B_Soldier_F";
+                };
+                class Item1 {
+                    dataType="Object";
+                    class PositionInfo {position[]={3073,5,8000};};
+                    side="West";
+                    flags=5;
+                    class Attributes {isPlayable=1;description="Ausbilder 2";};
+                    id=2;
+                    type="B_Soldier_F";
+                };
+            };
+            class Attributes {};
+        };
+        class Item1 {
+            dataType="Object";
+            class PositionInfo {position[]={3072,5.15,8001.5};};
+            side="Empty";
+            class Attributes {
+                name="exTerminal";
+                init="[this] call EUDEF_EX_fnc_registerTerminal;";
+            };
+            id=3;
+            type="Land_Laptop_unfolded_F";
+        };
+        class Item2 {
+            dataType="Trigger";
+            position[]={3072,5,8005};
+            class Attributes {
+                name="ausbildungszone_1";
+                sizeA=10;
+                sizeB=10;
+                isRectangle=0;
+            };
+            id=4;
+            type="EmptyDetector";
+        };
+        class Item3 {
+            dataType="Trigger";
+            position[]={3096,5,8005};
+            class Attributes {
+                name="ausbildungszone_2";
+                sizeA=10;
+                sizeB=10;
+                isRectangle=1;
+            };
+            id=5;
+            type="EmptyDetector";
+        };
+        class Item4 {
+            dataType="Object";
+            class PositionInfo {position[]={3072,5,8005};};
+            side="Empty";
+            class Attributes {};
+            id=6;
+            type="Land_HelipadCircle_F";
+        };
+        class Item5 {
+            dataType="Object";
+            class PositionInfo {position[]={3096,5,8005};};
+            side="Empty";
+            class Attributes {};
+            id=7;
+            type="Land_HelipadCircle_F";
+        };
+        class Item6 {
+            dataType="Group";
+            side="Civilian";
+            id=8;
+            class Entities {
+                items=1;
+                class Item0 {
+                    dataType="Object";
+                    class PositionInfo {position[]={3069,5,8008};};
+                    side="Civilian";
+                    flags=7;
+                    class Attributes {
+                        name="exDemo1";
+                        init="if (isServer) then {this allowFleeing 0; private _group = group this; _group setBehaviour 'CARELESS'; _group setSpeedMode 'LIMITED'; private _pos = getPosATL this; _group addWaypoint [_pos vectorAdd [6,0,0],0]; _group addWaypoint [_pos,0]; (_group addWaypoint [_pos,0]) setWaypointType 'CYCLE'};";
+                    };
+                    id=9;
+                    type="C_man_1";
+                };
+            };
+            class Attributes {};
+        };
+        class Item7 {
+            dataType="Group";
+            side="Civilian";
+            id=10;
+            class Entities {
+                items=1;
+                class Item0 {
+                    dataType="Object";
+                    class PositionInfo {position[]={3093,5,8008};};
+                    side="Civilian";
+                    flags=7;
+                    class Attributes {
+                        name="exDemo2";
+                        init="if (isServer) then {this allowFleeing 0; private _group = group this; _group setBehaviour 'CARELESS'; _group setSpeedMode 'LIMITED'; private _pos = getPosATL this; _group addWaypoint [_pos vectorAdd [6,0,0],0]; _group addWaypoint [_pos,0]; (_group addWaypoint [_pos,0]) setWaypointType 'CYCLE'};";
+                    };
+                    id=11;
+                    type="C_man_1";
+                };
+            };
+            class Attributes {};
+        };
+    };
+};

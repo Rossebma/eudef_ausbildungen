@@ -9,6 +9,8 @@ private _required = [
     "ace_medical_fnc_addWound", "ace_medical_fnc_adjustPainLevel", "ace_medical_fnc_getOpenWounds",
     "ace_medical_fnc_setUnconscious", "ace_medical_fnc_fullHeal",
     "ace_medical_engine_fnc_updateDamageEffects",
+    "ace_medical_status_fnc_updateWoundBloodLoss",
+    "ace_medical_treatment_fnc_hasTourniquetAppliedTo",
     "kat_circulation_fnc_updateInternalBleeding",
     "kat_circulation_fnc_updateBloodPressureChange",
     "kat_vitals_fnc_handleUnitVitals"

@@ -180,6 +180,24 @@ Für eine genaue Fehlermeldung stelle in `medic-script\settings.sqf` den Eintrag
 
 Der Generator aktiviert vor dem Anlegen der Wunden den KAT-Schutz gegen Soforttod. Standardmäßig prüft er jede Sekunde die von ihm erzeugten KI-Patienten. Er begrenzt Blutverlust, sichert die Restzeit bei einem ACE-Kreislaufstillstand und stützt bei aktiver KAT-Todesschwelle die Sauerstoffsättigung. Bereits versorgte Wunden werden dabei nicht neu angelegt. Die globalen ACE- und KAT-Einstellungen bleiben unverändert.
 
+### Wenn nach der Versorgung weiter „Moderate bleeding“ erscheint
+
+„Moderate bleeding“ beschreibt eine aktive Blutung. „Lost a large amount of blood“ beschreibt das bereits fehlende Blut. Die zweite Meldung kann nach erfolgreicher Versorgung bestehen bleiben.
+
+Meldet ACE eine positive Wundblutung, obwohl keine blutende Wunde ohne wirksames Tourniquet vorhanden ist, lässt der Monitor ACE die Rate neu berechnen. Das funktioniert auch bei deaktiviertem Verblutungsschutz. Teilversorgte Wunden, neue Treffer und innere KAT-Blutungen bleiben wirksam.
+
+Im Debug-Modus zeigt der RPT-Eintrag `[EUDEF_PG][checkWoundBleeding]` beim KI-Eigentümer die Patienten-ID und den korrigierten Wert. Für die Kontrolle über `getMedicalState` stehen folgende Werte zur Verfügung.
+
+| Feld | Bedeutung |
+|---|---|
+| `woundBleeding` | ACE-Faktor für äußere Wundblutung. Null bedeutet keine aktive äußere Blutung. |
+| `internalBleeding` | Separater KAT-Wert für innere Blutung |
+| `hemorrhage` | ACE-Blutverluststufe von 0 bis 4 |
+| `bloodVolume` und `katBloodVolumeMl` | ACE-Volumen in Litern und KAT-Volumen in ml. KAT liefert hier vor der Initialisierung den Ersatzwert −1. |
+| `ivRemainingMl` | Gesamter Rest in angehängten Infusionsbeuteln in ml |
+
+Vergleiche zwei Messungen beim KI-Eigentümer mit einigen Sekunden Abstand. Entfernte Clients erhalten Volumendaten zeitversetzt.
+
 ## Anhang für Missionsbauer
 
 Für die normale Bedienung genügen die Schritte am Laptop. Die folgenden Beispiele sind optional. Sie setzen eine zusätzliche Ablage `patientenablage_2` und einen Laptop namens `pgLaptop` voraus.

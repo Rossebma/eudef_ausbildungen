@@ -35,6 +35,7 @@ class EUDEF_PG {
     class ace {
         file = "medic-script\functions\medical\ace";
         class applyWounds {};
+        class checkWoundBleeding {};
     };
 
     class kat {

@@ -25,6 +25,11 @@ private _records = if (isServer) then {
             _unit setVariable ["kat_vitals_simpleMedical", false, true];
         };
 
+        // Die Blutungsrate muss auch bei ausgeschalteter Volumenuntergrenze stimmen.
+        if ((_unit getVariable ["ace_medical_woundBleeding", 0]) > 0) then {
+            [_unit, _id, _settings get "debug"] call EUDEF_PG_fnc_checkWoundBleeding;
+        };
+
         if (_settings get "protectBlood") then {
             private _floor = _unit getVariable ["EUDEF_PG_floor", _settings get "bloodFloor"];
             private _fluid = _unit getVariable ["kat_circulation_bodyFluid", [2700,3300,500,10000,6000]];

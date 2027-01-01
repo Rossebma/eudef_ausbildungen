@@ -12,9 +12,6 @@ Windows 11 · Steam · Arma 3, 64 Bit · Hauptversion 2.22 · EUDEF-Modset einsc
 5. **Prüfe die Ausnahmesituation.** Läuft die Straße flüssig, wiederhole den Vergleich im Fahrersitz, beim Blick durch die Optik, bei Nacht oder während einer staubigen Landung. Stell immer den Moment nach, der tatsächlich Probleme bereitet.
 6. **Vergleiche die lokale Testmission mit dem EUDEF-Server.** Lass dabei das vollständige EUDEF-Modset geladen. Prüfe bei ausbleibender Verbesserung die Bildratenlimits und die wirksame Sichtweite. Wie ihr anschließend die Last der Mission eingrenzt, steht in [Abschnitt 10](#10-multiplayer-und-mods).
 
-> **Für EUDEF besonders wichtig**  
-> Im EUDEF-Modset steckt **Dom's View Distance Mod** in einem Repack. Prüfe vor dem ersten Test, welche Sichtweite für deine Rolle gilt und ob sie sich beim Zoomen ändert. Auch ACE3 und die Mission können Werte vorgeben. Die Anleitung steht in [Abschnitt 3](#3-startwerte-und-sichtweiten).
-
 **Direkt zum passenden Abschnitt**
 
 | Wenn du … | Lies … |

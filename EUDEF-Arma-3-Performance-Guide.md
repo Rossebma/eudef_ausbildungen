@@ -1,7 +1,7 @@
 # Arma 3 – Mehr FPS und weniger Ruckler
 
 **EUDEF · Leitfaden für Spieler und Missionsbauer · 1. Januar 2027**  
-Windows 11 · Steam · Arma 3, 64 Bit · Hauptversion 2.22 · Beispiele aus dem SOCOM-Preset v1.2.4
+Windows 11 · Steam · Arma 3, 64 Bit · Hauptversion 2.22 · EUDEF-Modset einschließlich der Repacks
 
 ## 1 Schnelltest
 
@@ -10,10 +10,10 @@ Windows 11 · Steam · Arma 3, 64 Bit · Hauptversion 2.22 · Beispiele aus dem 
 3. **Prüfe die Grafikkarte.** Lass die Monitorauflösung unverändert. Senke unter **Optionen → Video → Allgemein** das 3D-Sampling von 100 % auf etwa 75 %, ersatzweise eine vergleichbare verfügbare Stufe. Steigen die FPS klar über die normale Schwankung, beginne mit **FSAA, Umgebungsverdeckung und Bild-in-Bild**. Stelle das Sampling danach zurück.
 4. **Prüfe die Sichtweite.** Reduziere nur die **Objektsichtweite**, zum Beispiel von 2.400 auf 1.200 m bei gleichbleibenden 3.000 m Gesamtsicht. Überprüfe, ob die Änderung in der Mission ankommt. Steigen die FPS deutlich, erhöhe die Entfernung anschließend so weit, wie du sie für deine Rolle brauchst.
 5. **Prüfe die Ausnahmesituation.** Läuft die Straße flüssig, wiederhole den Vergleich im Fahrersitz, beim Blick durch die Optik, bei Nacht oder während einer staubigen Landung. Stell immer den Moment nach, der tatsächlich Probleme bereitet.
-6. **Vergleiche ohne Mods, mit Preset und auf dem Server.** Bleiben beide Tests fast wirkungslos, prüfe zuerst Bildratenlimits und die aktive Sichtweitensteuerung. Untersuche anschließend Skripte, Speicher, Temperatur und Server. Die Vergleichsmethode steht in Abschnitt 2.
+6. **Vergleiche die lokale Testmission mit dem EUDEF-Server.** Lass dabei das vollständige EUDEF-Modset geladen. Prüfe bei ausbleibender Verbesserung die Bildratenlimits und die wirksame Sichtweite. Wie ihr anschließend die Last der Mission eingrenzt, steht in [Abschnitt 10](#10-multiplayer-und-mods).
 
 > **Für EUDEF besonders wichtig**  
-> Im untersuchten SOCOM-Preset sind CH View Distance und ACE3 enthalten. Beide können beim Einsteigen, Aussteigen oder Zoomen andere Werte setzen. Prüfe deshalb zuerst die wirksamen Entfernungen in Abschnitt 3, wenn sich am FPS-Zähler scheinbar nichts tut.
+> Im EUDEF-Modset steckt **Dom's View Distance Mod** in einem Repack. Prüfe vor dem ersten Test, welche Sichtweite für deine Rolle gilt und ob sie sich beim Zoomen ändert. Auch ACE3 und die Mission können Werte vorgeben. Die Anleitung steht in [Abschnitt 3](#3-startwerte-und-sichtweiten).
 
 **Direkt zum passenden Abschnitt**
 
@@ -53,7 +53,7 @@ Beim Vergleich helfen drei Werte.
 
 ### So vergleichst du zwei Einstellungen
 
-1. Starte Arma zunächst regulär. Nimm im Eden-Editor auf Altis eine spielbare Einheit an einem Straßenrand in Kavala. Speichere Position, Blickrichtung, Wetter und Tageszeit in der Mission. Lade vorab einmal die Szene und schwenke die Kamera, bis die Umgebung geladen ist.
+1. Starte Arma mit dem vollständigen EUDEF-Preset. Setze im Eden-Editor auf Drakovac eine spielbare Einheit an einen Straßenrand mit Blick auf mehrere Häuser. Speichere Position, Blickrichtung, Wetter und Tageszeit in der Mission. Lade die Szene einmal und schwenke die Kamera, bis die Umgebung geladen ist.
 2. Lege für Besonderheiten eigene Szenen an. Verwende dieselbe Fahrzeugklasse und denselben Sitz für Spiegel, dieselbe beleuchtete Straße für Nacht und dieselbe Kamera für Rauch. Laufe bei einem Streaming-Test dieselbe Route ab.
 3. Vergleiche **A → B → A → B → A → B**. Ändere einen Regler pro Vergleich. Wiederhole den Aufwärmdurchlauf bei einem Neustart, Treiber- oder Zweigwechsel. Bei langen Umbauten kannst du drei Aufnahmen je Zustand zusammenfassen und zum Schluss A noch einmal prüfen.
 4. Sortiere je Einstellung die drei Ergebnisse und nimm den mittleren Wert, den **Median**. Mach das getrennt für Durchschnitts-FPS und P99. Liegt der Unterschied innerhalb der Schwankungen, wiederhole den Test oder behalte die bessere Bildqualität.
@@ -75,11 +75,11 @@ Beim Vergleich helfen drei Werte.
 
 Eine GPU-Auslastung von 95 % ist ein **Hinweis**. Messintervall, mehrere GPUs, Videos und FPS-Limits können täuschen. Auch 25 % CPU-Gesamtauslastung schließen ein CPU-Limit nicht aus. Ein wichtiger Thread kann den Bildaufbau aufhalten, während andere Kerne frei sind. Windows darf ihn zwischen Kernen verschieben. Ein einzelner dauerhaft voll ausgelasteter Kern ist deshalb keine Voraussetzung für die Diagnose.
 
-### Vergleich mit KI
+### Vergleich mit KI im EUDEF-Modset
 
-[Yet Another Arma Benchmark, kurz YAAB](https://steamcommunity.com/sharedfiles/filedetails/?id=375092418), ist ein etwa zweiminütiges Workshop-Szenario mit KI, Schüssen und Explosionen. Abonniere es, starte **Einzelspieler → Szenarien** und führe mindestens drei Läufe mit identischen Einstellungen durch. Verwende in jedem Lauf dasselbe Grafikprofil. Wenn du Grafikregler bewertest, darf das Szenario die Testwerte nicht wieder überschreiben.
+Speichere eine Kopie der leeren Testszene auf Drakovac. Ergänze darin zwei gegnerische KI-Gruppen mit festen Startpositionen. Lass die Gruppen bei jedem Durchlauf nach derselben Zeit aufeinandertreffen. Behalte das vollständige EUDEF-Preset, die Kamera und die Grafikeinstellungen bei. Vergleiche zunächst die leere und die belebte Szene. Verwende dann für den Vergleich zweier Einstellungen ausschließlich die belebte Variante.
 
-Der Autor nennt durch die KI etwa **±2 FPS** natürliche Abweichung. Auf deinem PC kann sie größer sein. Verwende YAAB vor allem für CPU, Startparameter und Versionsvergleiche. Für den Spiegel im eigenen Fahrzeug oder Nachtbeleuchtung ist eine selbst gespeicherte Szene aussagekräftiger.
+Die KI verhält sich von Durchlauf zu Durchlauf unterschiedlich. Wiederhole jede Variante mindestens dreimal. Lokal berechnet dein Rechner auch die KI. Für die Beurteilung einer EUDEF-Mission wiederholt ihr den Versuch auf dem Dedicated Server und messt Spieler- und Serverleistung getrennt. Für diesen Test braucht ihr keine zusätzlichen Workshop-Inhalte.
 
 ## 3 Startwerte und Sichtweiten
 
@@ -116,22 +116,24 @@ Alle Entfernungen in Metern. Die angegebenen Werte sind Startpunkte bei brauchba
 
 | Situation | Gesamt | Objekte | Schatten | PiP, falls verwendet | Was muss erhalten bleiben? |
 |---|---:|---:|---:|---:|---|
-| Infanterie in dichter Stadt | 1.800 | 1.000 | 50 | Aus oder 300 | Fenster, Fahrzeuge und Straßenende |
+| Zu Fuß in dichter Bebauung | 1.800 | 1.000 | 50 | Aus oder 300 | Fenster, Fahrzeuge und Straßenende |
 | Infanterie im offenen Gelände | 2.500 | 1.500 | 75 | Aus oder 500 | Gebäude und Bewegungen am Gegenhang |
-| Beobachter oder DMR | 3.000 | 2.000 | 75 | Nach Anzeige | Relevante Objekte bleiben beim Zoomen sichtbar |
-| Fahrzeugbesatzung | 3.500 | 2.200 | 75 | 500 für Spiegel, 1.500 für Kamera testen | Rückwärtsfahrt und benötigte Kameras |
+| Beobachter oder DMR zu Fuß | 3.000 | 2.000 | 75 | Nach Anzeige | Relevante Objekte bleiben beim Zoomen sichtbar |
+| Bodenfahrzeug | 3.500 | 2.200 | 75 | 500 für Spiegel, 1.500 für Kamera testen | Rückwärtsfahrt und benötigte Kameras |
+| Boot oder Schiff | 4.000 | 2.500 | 75 | 1.000 bei Bordkamera | Stege, Uferbebauung und andere Boote |
 | Hubschrauber | 5.000 | 3.000 | 75 | 1.500 | Hindernisse, Landeplatz und Bordmonitore |
 | Schnelles Flugzeug | 8.000 | 4.500 | 75 | 2.500 | Flugplatz, Anflug und relevante Fahrzeuge |
 | Zeus mit vielen Einheiten | 3.000 | 1.800 | 50 | Aus oder nach Bedarf | Gleiche Kamerahöhe und gleicher Kartenausschnitt beim Vergleich |
 
 Die Gesamtsicht zeigt, wie weit du die Landschaft siehst. Erst die Objektsicht entscheidet mit, wie weit Häuser und Fahrzeuge gezeichnet werden. Modellgröße, Detailstufe, Wetter und Gelände können die sichtbare Entfernung zusätzlich verringern. **Ein sichtbarer Berg garantiert kein sichtbares Fahrzeug auf dem Berg.** Eine größere Objektsicht als Gesamtsicht bringt keinen sinnvollen Reichweitengewinn.
 
-### Wer steuert die Sichtweite?
+### Sichtweiten mit Dom's View Distance Mod und ACE3
 
-1. Prüfe unter **Optionen → Steuerung → Addons konfigurieren** die Belegung für [CH View Distance](https://steamcommunity.com/sharedfiles/filedetails/?id=837729515). Öffne das Menü im Spiel. Kontrolliere die Werte für zu Fuß, Bodenfahrzeug und Luftfahrzeug. Schalte für den Vergleich die automatische Kopplung an Zoom oder Gesamtsicht aus, sofern verfügbar.
-2. Prüfe in den Addon-Einstellungen [ACE View Distance](https://ace3.acemod.org/wiki/feature/viewdistance). ACE kann pro Fahrzeugart Werte, ein Limit sowie einen Faktor für die Objektsicht anwenden. Selbst die Übernahme der allgemeinen Videosichtweite kann mit einer eigenen Berechnung der Objektsicht verbunden sein. Das zeigt die [ACE-Funktion zur Sichtweitenänderung](https://github.com/acemod/ACE3/blob/master/addons/viewdistance/functions/fnc_changeViewDistance.sqf).
-3. Lass nach Möglichkeit **eine** Stelle die Entfernung automatisch ändern. Falls die Mission etwas erzwingt, dokumentiere den Wert und sprich die Änderung mit der Spielleitung ab. Der ähnlich benannte Mod [ACEView](https://steamcommunity.com/sharedfiles/filedetails/?id=3372876344) bietet unter anderem Ansichten für Bewusstlose und ist ein anderes Modul.
-4. Überprüfe den Wert nach Missionsstart, Einsteigen, Zoomen und Respawn. Wenn die Anzeige nur beim Zoomen einbricht, teste zuerst eine feste Objektsicht. Ein stärker vergrößerndes Visier kann zugleich andere Modelldetails anzeigen.
+1. Öffne **Optionen → Steuerung → Addons konfigurieren**. Suche nach [Dom's View Distance Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2512672547) und prüfe die CBA-Tastenbelegung zum Öffnen des Menüs. Die Standardtaste ist der umgekehrte Schrägstrich (`\`). Im EUDEF-Profil kann die Belegung abweichen.
+2. Wähle im Modmenü die passende Kategorie. Du kannst Sichtweite und Geländeraster für **zu Fuß, Wasserfahrzeuge, Bodenfahrzeuge, Hubschrauber und sonstige Luftfahrzeuge** getrennt einstellen. Unbemannte Fahrzeuge ordnet die Mod der jeweiligen Fahrzeugart zu. Die drei Vorschläge für Spieler zu Fuß in der Tabelle sind Alternativen für dieselbe Kategorie.
+3. Prüfe in den CBA-Addon-Optionen die Kopplung der Objektsicht an die Gesamtsicht und die Sichtweitenerhöhung beim Zoomen. Setze die Zoom-Erhöhung für den Vergleich auf null und löse die Kopplung, soweit die Servervorgaben das erlauben. Verändere anschließend nur die Objektsicht. Die Spielleitung kann die maximalen Werte begrenzen.
+4. Prüfe zusätzlich [ACE View Distance](https://ace3.acemod.org/wiki/feature/viewdistance). Ist die Funktion aktiviert, kann ACE pro Fahrzeugart Entfernungen und einen Faktor für die Objektsicht setzen. Das gilt auch beim Übernehmen der allgemeinen Videosichtweite, wie die [ACE-Funktion zur Sichtweitenänderung](https://github.com/acemod/ACE3/blob/master/addons/viewdistance/functions/fnc_changeViewDistance.sqf) zeigt. Die Repack-Einträge **ACEView** und **ACEView Extended** sind eigenständige Erweiterungen.
+5. Prüfe die Werte nach Missionsstart, Einsteigen, Zoomen und Respawn. Wenn sie unerwartet wechseln, halte die aktive Kategorie und die angezeigten Werte fest. Stimmt mit der Spielleitung ab, welche Funktion die Sichtweite steuern soll.
 
 **Optionaler Kontrollblick für Missionsbauer.** In der lokalen Eden-Vorschau kannst du über Esc die [Debug-Konsole](https://wiki.arma3.io/topics/Debug_Console.html) öffnen. Führe diesen Ausdruck lokal aus oder nutze ihn im Beobachtungsfeld. Er liest nur die aktuellen Werte. In normalen Mehrspielermissionen ist die Konsole meist gesperrt.
 
@@ -216,7 +218,7 @@ Auf einem 4K-Monitor ergeben 50 % Sampling eine 3D-Szene in 1.920 × 1.080, wäh
 | **Dynamische Lichter** / Dynamic Lights | Mittel | Mittel bis hoch | Begrenzt die Zahl gleichzeitig berücksichtigter Lichtquellen, etwa Lampen und Scheinwerfer. Nachts an der Basis Hoch → Standard prüfen. Bei zu niedriger Stufe können wichtige Lichtquellen wegfallen oder wechseln. |
 | **Wasserreflexionen** / Water Reflections | Gering bis mittel | Mittel bis hoch | Qualität der Spiegelungen auf Wasserflächen. Aus und eine mittlere verfügbare Stufe am Hafen oder im Tiefflug vergleichen. In einer trockenen Stadt ist kaum ein Gewinn zu erwarten. |
 
-**Nachttest für das SOCOM-Preset.** Stell dasselbe Fahrzeug mit eingeschaltetem Licht vor eine Hauswand. Schwenke einmal mit und einmal ohne Nachtsicht über die Szene. Prüfe dynamische Lichter, Bloom und die Erkennbarkeit der verwendeten Lichtmodule nacheinander. Eine Einstellung, die Lichtquellen verschwinden lässt, eignet sich schlecht als allgemeine Empfehlung.
+**Nachttest mit dem EUDEF-Modset.** Nutze denselben Standort und dieselbe Uhrzeit. Schalte erst die Fahrzeugscheinwerfer, danach die Nachtsicht und dann das verwendete Lichtmodul zu. Verwende bei jeder Wiederholung dieselbe Ausrüstung für ITN und BettIR. Teste Leuchtmittel mit Brighter Flares getrennt. Prüfe beim Senken der dynamischen Lichter, ob alle für dich wichtigen Lichtquellen sichtbar bleiben.
 
 ### 4.4 Anzeige
 
@@ -252,7 +254,7 @@ Auf einem 4K-Monitor ergeben 50 % Sampling eine 3D-Szene in 1.920 × 1.080, wäh
 
 **AO im Detail.** Bei *Aus* fehlen die zusätzlichen Kontaktschatten. Teste zuerst die niedrigste verfügbare AO-Stufe. Die Verfahren SSAO, HDAO und HBAO+ arbeiten unterschiedlich. Vergleiche die im Menü angebotenen Varianten an derselben Hausecke mit einem geparkten Fahrzeug. Entscheide nach Bildwirkung und Framezeit. Der Hersteller deiner Grafikkarte entscheidet die Wahl nicht allein.
 
-**Dunst im SOCOM-Preset.** [Reduced Haze Mod v3.1](https://steamcommunity.com/sharedfiles/filedetails/?id=1397683809) ist im untersuchten Export enthalten. Prüfe vor einem Vergleich, ob die Mission oder der Mod die Darstellung bereits beeinflusst. Das Spiel hat seit Update 2.16 eine eigene Dunstoption.
+**Dunst auf EUDEF-Karten.** Vergleiche die Dunstoption auf Drakovac oder Rosche bei gleicher Uhrzeit, Bewölkung, Nebeldichte und Sichtweite. Die EUDEF-Repacks enthalten unter anderem Real Lighting and Weather und Splendid Lighting Plus. Lass die Beleuchtungs- und Wetterbedingungen für beide Durchläufe unverändert. Seit 2.16 können Mission und Server die Dunstoption vorgeben.
 
 [Bohemia zu Dunst und Servervorgaben](https://dev.arma3.com/post/spotrep-00114) · [HDAO](https://dev.arma3.com/post/spotrep-00017) · [HBAO+](https://dev.arma3.com/post/sitrep-00138)
 
@@ -359,7 +361,7 @@ Bohemia verteilt über **profiling** experimentelle Änderungen an der Engine. D
 2. Schließe Arma und den Launcher. Öffne in der **Steam-Bibliothek → Rechtsklick auf Arma 3 → Eigenschaften → Spielversionen und Betas**. Je nach Steam-Oberfläche heißt der Reiter nur **Betas**.
 3. Wähle **profiling – Performance Profiling Build**. Du brauchst keinen Zugangscode. Warte, bis Steam den Download abgeschlossen hat.
 4. Starte Arma **ganz normal über den Launcher**. Die zusätzlichen EXE-Dateien mit `profiling` im Dateinamen enthalten erweiterte Diagnosefunktionen. Bohemia empfiehlt den meisten Spielern die automatisch gewählte Standarddatei des Zweigs.
-5. Kontrolliere die Buildnummer. Lass alle anderen Startoptionen unverändert. Wiederhole die Messungen und teste anschließend das echte Preset einschließlich TeamSpeak, ACRE2, Beitritt, Fahrzeug, Optik und Respawn.
+5. Kontrolliere die Buildnummer. Lass alle anderen Startoptionen unverändert. Wiederhole die Messungen und teste anschließend das vollständige EUDEF-Preset einschließlich TeamSpeak, ACRE2, Beitritt, Fahrzeug, Optik und Respawn.
 6. Bei Fehlern oder fehlendem Vorteil wählst du im selben Steam-Reiter wieder **Standardversion** beziehungsweise **Keine**. Warte den Download ab und prüfe die Buildnummer. Falls danach Dateien fehlen, verwende **Eigenschaften → Installierte Dateien → Dateien auf Fehler überprüfen**.
 
 ### Was frühere Berichte über große Gewinne bedeuten
@@ -430,7 +432,7 @@ Mit **2.20** hat Bohemia die Verteilung von Rechenaufgaben auf mehrere Kerne im 
 
 ## 8 Hintergrundprogramme
 
-**Behalte den für die Mission benötigten Funk.** Bei ACRE2 gehören TeamSpeak und das passende Plugin zum Einsatz. Beginne mit Videoübertragung, parallelen Aufzeichnungen und Downloads. Die bloße Installation eines Programms ist kein Hinweis auf einen Leistungsverlust.
+**Behalte den für die Mission benötigten Funk.** Im EUDEF-Modset gehören für ACRE2 TeamSpeak und das passende Plugin zum Einsatz. Beginne mit Videoübertragung, parallelen Aufzeichnungen und Downloads. Die bloße Installation eines Programms ist kein Hinweis auf einen Leistungsverlust.
 
 | Programm oder Tätigkeit | Möglicher Engpass | Gegenprobe |
 |---|---|---|
@@ -443,7 +445,7 @@ Mit **2.20** hat Bohemia die Verteilung von Rechenaufgaben auf mehrere Kerne im 
 | Wallpaper Engine, animierte Hintergründe, RGB- und Hardwaretools | GPU oder wiederkehrende CPU-Spitzen | Animation pausieren und doppelte Sensorabfragen beenden. Benötigte Lüfter- oder Gerätesteuerung weiter betreiben. |
 | Mehrere Overlays wie Steam, Discord, Treiber und RTSS | Zusätzliche Einblendungen, mögliche Konflikte | Ein einziges Messwerkzeug verwenden. Bei einem problematischen Overlay extern ohne Einblendung aufzeichnen. |
 | Virtuelle Maschinen, Docker, WSL-Last, Kompilierung, Videoexport, lokaler Spielserver | CPU-Zeit, RAM, Datenträger | Aktive Jobs geordnet anhalten. Prüfen, ob ein lokaler Server tatsächlich noch gebraucht wird. |
-| ReShade oder weitere nachträgliche Filter | GPU-Zeit pro Bild, besonders bei zusätzlichen AO- und Schärfefiltern | Mit unverändertem Spielbild vergleichen. Servervorgaben beachten. |
+| Zusätzliche Bildfilter im Grafiktreiber | GPU-Zeit pro Bild, besonders bei zusätzlichen AO- und Schärfefiltern | Mit unverändertem Spielbild vergleichen. Servervorgaben beachten. |
 | TeamSpeak mit ACRE2, Eingabegeräte und Headtracking | Einsatzfunktionen, selten einzelne Zusatzplugins | Kernfunktionen aktiv lassen. Nur entbehrliche Zusatzplugins einzeln in einer Testmission prüfen. |
 
 **So findest du den Verursacher.** Öffne mit `Strg + Umschalt + Esc` den Task-Manager. Sortiere nacheinander nach CPU, Arbeitsspeicher, Datenträger und GPU. Prüfe bei Videoaufzeichnung auch **Video Encode** und bei laufenden Streams **Video Decode**. Vergleiche die Szene anschließend wieder im Vordergrund. Arma kann bei einem Fensterwechsel selbst die Bildrate reduzieren.
@@ -475,9 +477,9 @@ Der Prozessor muss unter anderem Simulation, Skripte und die Vorbereitung sichtb
 - **Mehrere schnelle Kerne** helfen parallelen Engine-Aufgaben, Funk, Browser und Aufnahme. Bei einem neuen, vor allem für Arma genutzten Rechner würde ich sechs bis acht leistungsfähige Kerne als Ausgangspunkt vergleichen. Eine hohe Gesamtzahl langsamerer Kerne oder ein großer Vorsprung beim 3D-Rendering sagt allein wenig über Arma aus.
 - **Weitere Kerne** sind besonders interessant, wenn neben dem Client ein lokaler Server, eine VM oder CPU-basiertes Streaming läuft. Bei Prozessoren mit unterschiedlichen Kerntypen oder mehreren Kerngruppen zuerst mit aktuellen Chipsatztreibern und automatischer Zuteilung messen.
 
-**Zur Größenordnung.** Ein Nutzer im [ComputerBase-Forum, Beiträge 515 und 518](https://www.computerbase.de/forum/threads/arma3-performance-of-ryzen.1672767/page-26), berichtet für YAAB von etwa 95–100 FPS mit einem optimierten Ryzen 7 5800X und 120–125 FPS nach dem Wechsel auf einen 5800X3D. Er weist ausdrücklich auf manuelles Tuning hin. Das ist ein älterer Erfahrungswert mit einem bestimmten System. Daraus lässt sich weder der isolierte Cache-Effekt noch ein fester Prozentsatz für 2.22 oder EUDEF ableiten.
+**Zur Größenordnung.** Ein Nutzer im [ComputerBase-Forum, Beiträge 515 und 518](https://www.computerbase.de/forum/threads/arma3-performance-of-ryzen.1672767/page-26), berichtet für das externe Testszenario Yet Another Arma Benchmark (YAAB) von etwa 95–100 FPS mit einem optimierten Ryzen 7 5800X und 120–125 FPS nach dem Wechsel auf einen 5800X3D. Er weist ausdrücklich auf manuelles Tuning hin. Das ist ein älterer Erfahrungswert mit einem bestimmten System. Daraus lässt sich weder der isolierte Cache-Effekt noch ein fester Prozentsatz für 2.22 oder EUDEF ableiten.
 
-**Beim Vergleichen von CPUs** sind Ergebnisse mit gleicher Arma-Version, gleichem YAAB-Preset, demselben RAM, derselben GPU und mehreren Läufen besonders hilfreich. Ein alter Spielstand ohne Mods, ein öffentlicher Server mit 80 Spielern und eine leere Editoransicht sind drei unterschiedliche Tests.
+**Beim Vergleichen von CPUs** sind Ergebnisse mit gleicher Arma-Version, derselben Testmission, demselben RAM, derselben GPU und mehreren Läufen besonders hilfreich. Prüfe die Leistung für EUDEF zusätzlich in der gespeicherten Testszene mit dem gesamten Modset. Ein Bild aus dem leeren Editor ist mit einer laufenden Mission nur eingeschränkt vergleichbar.
 
 ### Arbeitsspeicher – Kapazität, Kanäle und Geschwindigkeit
 
@@ -536,30 +538,32 @@ flowchart TD
 
 ### Ein gemeinsamer EUDEF-Vergleich
 
-1. **Spieler** starten eine kleine Vanilla-Szene auf Altis. Ein Spieler, gleicher Blick auf Kavala, keine zusätzlichen Skripte. Die Mission vor dem Laden von Mods speichern.
-2. **Dieselben Spieler** starten die unveränderte Szene mit dem vollständigen SOCOM-Preset. Wetter, Perspektive und wirksame Sichtweite erneut prüfen. Eine Differenz zeigt den Einfluss des geladenen Pakets samt Einstellungen. Funktionen, die nur mit bestimmten Fahrzeugen oder Geräten laufen, bleiben dabei eventuell inaktiv.
-3. **Spielleitung** stellt eine schlanke Testmission auf dem Dedicated Server mit demselben Preset bereit. Spieler wiederholen die Szene. Erst danach die problematische Mission mit gleicher Spielerposition vergleichen, soweit die Karte das zulässt.
-4. **Zeus oder Missionsbauer** löst das verdächtige Ereignis zu einer abgesprochenen Uhrzeit aus. Beispiele sind das Erzeugen einer Fahrzeuggruppe, der Beginn eines Gefechts oder die Landung eines Hubschraubers. Die Spieler melden Ort, Sitz, Blickrichtung, Auslöser und Dauer.
+1. **Spieler** laden das vollständige EUDEF-Preset und starten die leere Referenzmission aus Abschnitt 2 lokal auf Drakovac. Jeder notiert am vereinbarten Standort mit derselben Blickrichtung die eigenen Ausgangswerte.
+2. **Spielleitung** startet die gleiche Referenzmission auf dem Dedicated Server. Alle vergleichen die wirksamen Sichtweiten, Wetter, Ausrüstung und Perspektive mit dem lokalen Lauf. Haltet die Spielerzahl während der Messung konstant.
+3. **Testteam** wiederholt den Durchlauf mit der KI-Variante aus Abschnitt 2. Prüft danach die Einsatzmission. Liegt sie auf einer anderen Karte, erstellt die leere Vergleichsszene direkt dort, zum Beispiel auf Rosche, Anizay oder Sa’hatra. Verwendet für beide Szenen dieselbe Position.
+4. **Zeus** löst das verdächtige Ereignis zum vereinbarten Zeitpunkt aus, etwa die Landung eines Hubschraubers. Nutzt den im Repack enthaltenen [Zeus Framerate Monitor Rework](https://steamcommunity.com/sharedfiles/filedetails/?id=3707546641), sofern verfügbar. Damit erkennt ihr, welche Spieler gleichzeitig FPS verlieren. Kurze Einzelhänger prüft jeder zusätzlich in seiner lokalen Framezeitaufzeichnung.
 5. **Angemeldeter Admin** erfasst parallel im Spielchat mit `#monitor 5` die Serverwerte alle fünf Sekunden. `#monitor 0` beendet die Ausgabe. Bei kurzen Aussetzern für einen begrenzten Zeitraum `#monitor 1` verwenden. Zeitstempel mit den Client-Aufzeichnungen vergleichen.
-6. **Testteam** ändert in einer Kopie der Mission eine Sache und wiederholt den Versuch. Bei einer Modsuche nur im separaten, abgestimmten Testpreset arbeiten. Benötigte Abhängigkeiten gemeinsam laden und die Originalmission nie mit fehlenden Addons überschreiben.
+6. **Testteam** ändert in einer Kopie der Mission nur einen Auslöser, etwa die Zahl aktiver KI-Gruppen oder die Zahl gleichzeitig geöffneter Livebilder. Lasst die EUDEF-Repacks vollständig geladen. Auch ein rein clientseitiger Bestandteil kann für die Spieler vorgesehen sein, obwohl er auf dem Server fehlt.
 
 **Einordnung.** Für einen standardmäßig auf 50 Simulationsschritte pro Sekunde begrenzten Dedicated Server nennt die Dokumentation anhaltende Werte unter etwa 20 als Überlastungsindiz. Das ist ein grober Richtwert. Prüfe das tatsächlich gesetzte Limit, die Spielerzahl und den Verlauf. Ein leerer Server kann absichtlich langsamer laufen. Ein einzelner Tiefpunkt beim Beitritt ist anders zu bewerten als zehn Minuten niedrige Simulationsrate während des Gefechts.
 
 [Serverbefehle](https://wiki.arma3.io/topics/Multiplayer_Server_Commands.html) · [Serverdiagnose und Richtwerte](https://wiki.arma3.io/topics/Basic_Server_Config_File.html) · [Konfigurierbare Bildratenlimits](https://wiki.arma3.io/topics/Startup_Parameters.html) · [Verteilung der Simulationsarbeit](https://wiki.arma3.io/topics/Multiplayer_Scripting.html)
 
-### Typische Tests mit dem SOCOM-Preset v1.2.4
+### Fehlersuche mit dem EUDEF-Modset
 
-Die Modnamen stammen aus dem lokalen Launcher-Export `Arma 3 Preset SOCOM v124.html`. Die Tabelle zeigt **Prüfkandidaten nach Symptom**. Aus dem Export allein geht weder die aktuelle Serverkonfiguration noch ein gemessener Leistungsverlust hervor.
+**Grundlage** sind der Launcher-Export `EUDEF SPIELEN.html` und die Repack-Liste `eudef_mods.txt` im Ordner `mods`. Die HTML-Datei nennt die einzeln geladenen Mods und EUDEF-Pakete. Die TXT-Datei schlüsselt deren Inhalte auf. Als entfernt oder vorläufig herausgenommen markierte Einträge sind hier ausgenommen.
 
-| Symptom | Kandidaten aus dem Preset | So grenzt ihr es ein |
+Die Tabelle nennt passende **Prüfkandidaten** für jedes Symptom. Ob eine Funktion in der konkreten Mission aktiv ist und wie viel Leistung sie kostet, müsst ihr in der Szene prüfen. Die verlinkten Workshop-Seiten erklären die Originalfunktionen. Ihr braucht die enthaltenen Mods für den Test nicht zusätzlich zu abonnieren.
+
+| Symptom | EUDEF-Komponenten und Einstellungen | So grenzt ihr es ein |
 |---|---|---|
-| Beim Einsteigen oder Zoomen brechen die FPS weg | CH View Distance, ACE View Distance, PiP | Vor und nach dem Wechsel Sichtweiten auslesen. Erst mit festen Entfernungen vergleichen, dann die Kameras getrennt testen. |
-| Staub bei der Landung oder mehrere Explosionen | [GTSA] HELOS EFX, [GTSA] Blastcore edited, Partikelqualität | Gleicher Hubschrauber, Untergrund, Anflug und Beobachter. Zuerst nur Partikelqualität ändern. Im Testpreset danach jeweils eine Effektgruppe vergleichen. |
-| Nur bei geöffnetem Tablet oder Livebild | Better CAS Environment, cTab, ATAK Enhancements, Drohnenansichten | Gerät geschlossen → Karte offen → Video aktiv → Wärmebild mit Tracker. [BCE](https://steamcommunity.com/sharedfiles/filedetails/?id=2853828143) nennt für die Personenerkennung im Wärmebild ausdrücklich einen Leistungseinfluss. |
-| Nachts in der Nähe vieler Lampen und Fahrzeuge | ITN, BettIR, Brighter Flares, Fahrzeuglicht, Nachtsicht | Dieselbe Szene bei derselben Uhrzeit. Lichtquellen schrittweise zuschalten. Dynamische Lichter getrennt von Bloom und Nachtsicht vergleichen. |
-| Nur bei vielen Schüssen und Explosionen | JSRS, Enhanced Soundscape, Enhanced Soundscape Plus, Partikeleffekte | Gleiches Gefecht einmal im Blick, einmal hinter einer Sichtbarriere testen. Gegenprobe mit kontrolliertem Sound-Preset. Ein Blickwechsel allein beweist noch keine Audio-Ursache. |
-| Im Gefecht sinkt gleichzeitig die Serverleistung | KI-Menge, LAMBS-Module, zivile Präsenz, Missionsskripte | Aktive KI-Gruppen und Fahrzeuge zählen. Identische Wellen mit vergleichbaren Gruppen testen. Server-FPS und betroffene Clients zusammen erfassen. |
-| Nur auf einer stark bebauten Karte | Gebäudedichte, Terrain, Dekorationen und zusätzliche Objektpakete | Dieselbe Karte einmal leer und einmal mit den platzierten Objekten prüfen. Blick auf die Stadt mit Blick aufs freie Feld vergleichen. |
+| FPS fallen beim Einsteigen, Zoomen oder Wechsel zur Drohne | Dom's View Distance Mod, ACE View Distance, PiP | Vor und nach dem Wechsel Sichtweiten aus Abschnitt 3 ablesen. Erst mit festen Entfernungen vergleichen, dann die Kameraansichten getrennt zuschalten. |
+| Einbrüche bei Explosionen, Einschlägen oder Rauch | Aaren's Blast Effects, Some Effects Rework – Impacts, Enhanced missile smoke + light, ACE-Option „particles“ | Wiederholt dasselbe Ereignis aus fester Entfernung. Vergleicht zuerst die Partikelstufen. Testet danach getrennt einen Einschlag auf freiem Feld und einen an einem Gebäude. |
+| Einbruch beim Öffnen von Tablet oder Livebild | cTab 1erGTD, ATAK Enhancements by Iceman, Better CAS Environment | Vergleicht nacheinander Gerät geschlossen, Karte geöffnet, Livebild und Wärmebild mit Personenerkennung. Die [BCE-Dokumentation](https://steamcommunity.com/sharedfiles/filedetails/?id=2853828143) weist bei der Personenerkennung auf zusätzliche Last hin. |
+| Probleme bei Nacht oder Leuchtmitteln | ITN – Illuminate The Night, BettIR NVG, Brighter Flares, Splendid Lighting Plus | Schaltet jeweils eine Lichtquelle hinzu. Prüft die dynamischen Lichter getrennt von Bloom und Nachtsicht. |
+| Aussetzer bei vielen Schüssen und Explosionen | JSRS Soundmod [EuDef] mit Sonus und JSRS SOUNDMOD 2025, Echoes of War – Sound Upgrade, Partikeleffekte | Vergleicht eine feste Schussfolge mit und ohne sichtbare Einschläge. Prüft danach getrennt die Partikelqualität. Die Beobachtung allein belegt noch keine Audio-Ursache. |
+| Im Gefecht sinkt gleichzeitig die Serverleistung | KI Mods [EuDef], darunter LAMBS_Danger.fsm, LAMBS_Suppression und LAMBS_Turrets | Haltet Spielerzahl, Fahrzeuge und Ausrüstung gleich. Ändert nur die Zahl der aktiven KI-Gruppen. Vergleicht Server-FPS und Spielerwerte zum gleichen Zeitpunkt. |
+| Nur an bestimmten Orten brechen die FPS ein | Karten [EuDef], CUP Terrains, platzierte Gebäude, Innenräume und Dekoration | Vergleicht an derselben Position auf Drakovac oder Rosche die leere Karte mit der ausgebauten Mission. Blick auf die Häuser und ins freie Gelände getrennt messen. |
 | Leistung nimmt im Missionsverlauf ab | Zurückbleibende Fahrzeuge, Wracks, Objekte, aktive Skripte, Speicher | Zum selben Ausgangspunkt zurückkehren. Zahl aktiver Einheiten und Objekte, RAM, VRAM, Temperaturen und neue RPT-Fehler mit dem Missionsbeginn vergleichen. |
 
 ### Maßnahmen für Missionsbauer
@@ -595,7 +599,8 @@ Die Modnamen stammen aus dem lokalen Launcher-Export `Arma 3 Preset SOCOM v124.h
 | CPU, GPU, VRAM, RAM, Speicherdatenrate | | |
 | Windows-Version und Grafiktreiber | | |
 | Karte, Ort, Blickrichtung, Wetter und Uhrzeit | | |
-| Mission, Preset, Spielerzahl und Sitz | | |
+| EUDEF-Mission, Karte, Spielerzahl und Sitz | | |
+| Sichtweitenkategorie, Zoom-Erhöhung und aktive ACE-Vorgaben | | |
 | Auflösung, Sampling, FSAA, AO und PiP | | |
 | Gesamt-, Objekt-, Schatten- und PiP-Sicht | | |
 | Veränderte Einstellung | | |
@@ -610,7 +615,7 @@ Die Modnamen stammen aus dem lokalen Launcher-Export `Arma 3 Preset SOCOM v124.h
 **Kurze Meldung für Discord**
 
 ```text
-Arma-Build / Branch / Preset
+Arma-Build / Branch / EUDEF-Preset und Stand der Repacks
 CPU / GPU / RAM / Auflösung
 Mission / Karte / Uhrzeit / Rolle oder Sitz
 Auslöser und Dauer des Problems
@@ -629,7 +634,7 @@ Bei reproduzierbaren Fehlern hilft ein kurzer, bereinigter RPT-Ausschnitt zum pa
 
 **Was belastbar ist.** Bohemias technische Berichte und Versionshinweise beschreiben Änderungen an der Engine. Die hier verlinkte Fassung des Bohemia Community Wiki auf wiki.arma3.io ist ein lesbarer Spiegel der Community-Dokumentation. Bei Abweichungen haben neuere, konkrete Versionshinweise Vorrang. Microsoft und die Treiberhersteller erklären die Funktionsweise ihrer Optionen. Eine dokumentierte Funktion verspricht noch keinen FPS-Gewinn in Arma.
 
-**Wo die Messwerte Grenzen haben.** Für 2.22 mit SOCOM v1.2.4 habe ich keine kontrollierte Messreihe gefunden, die alle Grafikstufen auf vergleichbarer Hardware abdeckt. Die folgenden Beispiele illustrieren, wie stark die Antwort von Szene und Testmethode abhängt.
+**Wo die Messwerte Grenzen haben.** Für Arma 3 2.22 mit dem vollständigen EUDEF-Modset einschließlich der Repacks habe ich keine Messreihe gefunden, die sämtliche Grafikoptionen abdeckt. Die folgenden externen Tests dienen zur Einordnung der Technik. Die Zahlen lassen sich nicht direkt auf eure Einsätze übertragen.
 
 | Quelle und Test | Beobachtung | Sinnvolle Übertragung |
 |---|---|---|

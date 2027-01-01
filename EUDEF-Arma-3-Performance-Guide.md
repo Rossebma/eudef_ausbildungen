@@ -12,9 +12,6 @@ Windows 11 · Steam · Arma 3, 64 Bit · Hauptversion 2.22 · Beispiele aus dem 
 5. **Prüfe die Ausnahmesituation.** Läuft die Straße flüssig, wiederhole den Vergleich im Fahrersitz, beim Blick durch die Optik, bei Nacht oder während einer staubigen Landung. Stell immer den Moment nach, der tatsächlich Probleme bereitet.
 6. **Vergleiche ohne Mods, mit Preset und auf dem Server.** Bleiben beide Tests fast wirkungslos, prüfe zuerst Bildratenlimits und die aktive Sichtweitensteuerung. Untersuche anschließend Skripte, Speicher, Temperatur und Server. Die Vergleichsmethode steht in Abschnitt 2.
 
-> **Für EUDEF besonders wichtig**  
-> Im untersuchten SOCOM-Preset sind CH View Distance und ACE3 enthalten. Beide können beim Einsteigen, Aussteigen oder Zoomen andere Werte setzen. Prüfe deshalb zuerst die wirksamen Entfernungen in Abschnitt 3, wenn sich am FPS-Zähler scheinbar nichts tut.
-
 **Direkt zum passenden Abschnitt**
 
 | Wenn du … | Lies … |
